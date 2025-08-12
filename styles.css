@@ -7,11 +7,12 @@
 
 body {
     font-size: 1rem;
+    background-color: #fbdab9;
     font-family: 'Montserrat';
 }
 
 header {
-    background-color: #ffffff;
+    background-color: #252018;
 }
 
 
@@ -26,9 +27,7 @@ section {
 }
 
 .inicio-fundo {
-    /* aula 3 */
     background-image: url('img/4965007.jpg');
-    /* Substitua pelo caminho da sua imagem */
     background-size: cover;
     background-position: right;
     border-radius: 80px;
@@ -38,7 +37,7 @@ section {
     margin: 0 auto;
 }
 
-/* posicionamento para a imagem à direita */
+
 .img-inicio {
     position: absolute;
     right: 0;
@@ -100,7 +99,7 @@ h2 {
 }
 
 #galeria {
-    background-color: #FAF4F4;
+    background-color: #252018;
 
 }
 
@@ -118,7 +117,7 @@ h2 {
 }
 
 .formulario {
-    background-color: #ffffff;
+    background-color: #f0d6b5;
     padding: 2rem;
     /* Espaçamento interno dentro do formulário */
     border-radius: 10px;
